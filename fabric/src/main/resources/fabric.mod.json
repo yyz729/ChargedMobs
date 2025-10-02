@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "chargedmobs",
+  "version": "${version}",
+  "name": "ChargedMobs",
+  "description": "",
+  "authors": [
+    "yyz729"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/charged-mobs"
+  },
+  "license": "MIT",
+  "icon": "assets/chargedmobs/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.yyz.chargedmobs.fabric.ChargedMobsFabric"
+    ],
+    "client": [
+      "com.yyz.chargedmobs.fabric.client.ChargedmobsFabricClient"
+    ]
+  },
+  "mixins": [
+    "chargedmobs.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

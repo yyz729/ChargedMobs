@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "chargedmobs"
+version = "${version}"
+displayName = "ChargedMobs"
+authors = "yyz729"
+description = '''
+Modrinth https://modrinth.com/mod/charged-mobs
+Curseforge https://www.curseforge.com/minecraft/mc-mods/charged-mobs
+Github https://github.com/yyz729/ChargedMobs
+'''
+#logoFile = ""
+
+[[dependencies.chargedmobs]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.chargedmobs]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
+

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.yyz.chargedmobs.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [
+    "LivingEntityRendererMixin"
+  ],
+  "mixins": [
+    "LivingEntityMixin",
+    "ServerWordMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
